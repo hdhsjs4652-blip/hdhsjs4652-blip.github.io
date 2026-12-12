@@ -1,15 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>KIANAZ VELORA | Fashion Model & Artist</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
-
-<style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>KIANAZ VELORA | Fashion Model & Artist</title><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet"><style>
 * {
     margin: 0;
     padding: 0;
@@ -27,8 +19,8 @@ body {
 }
 
 header {
-    height: 85px;
-    padding: 0 7%;
+    min-height: 85px;
+    padding: 20px 7%;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -37,25 +29,25 @@ header {
 
 .logo {
     font-family: 'Playfair Display', serif;
-    font-size: 23px;
+    font-size: 22px;
     letter-spacing: 3px;
 }
 
 nav {
     display: flex;
-    gap: 30px;
+    gap: 25px;
 }
 
 nav a {
     color: #333;
     text-decoration: none;
-    font-size: 12px;
+    font-size: 11px;
     letter-spacing: 1.5px;
 }
 
 .hero {
     min-height: 570px;
-    padding: 120px 8%;
+    padding: 110px 8%;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -70,7 +62,7 @@ nav a {
 
 .hero h1 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(55px, 10vw, 110px);
+    font-size: clamp(58px, 10vw, 110px);
     font-weight: 400;
     line-height: 1;
     letter-spacing: -3px;
@@ -79,12 +71,14 @@ nav a {
 .hero p {
     margin-top: 30px;
     font-size: 12px;
-    letter-spacing: 3px;
+    letter-spacing: 2px;
+    line-height: 2;
     color: #777;
+    max-width: 500px;
 }
 
 .hero a {
-    margin-top: 45px;
+    margin-top: 40px;
     width: fit-content;
     padding: 14px 28px;
     border: 1px solid #222;
@@ -126,20 +120,20 @@ nav a {
 
 .grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px 22px;
 }
 
 .work {
     overflow: hidden;
-    background: #ddd9d0;
 }
 
 .work img {
-    width: 100%;
-    height: 570px;
-    object-fit: cover;
     display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    background: #d8d5ce;
     transition: transform .6s;
 }
 
@@ -148,9 +142,10 @@ nav a {
 }
 
 .work p {
-    padding: 15px 0;
-    font-size: 11px;
+    padding: 14px 0 0;
+    font-size: 10px;
     letter-spacing: 2px;
+    color: #555;
 }
 
 .contact {
@@ -188,115 +183,134 @@ footer {
     color: #777;
 }
 
-@media(max-width: 650px) {
+@media(max-width: 600px) {
     header {
-        padding: 0 5%;
+        padding: 20px 5%;
     }
 
     .logo {
-        font-size: 17px;
+        font-size: 16px;
+        letter-spacing: 2px;
     }
 
     nav {
-        gap: 15px;
+        gap: 13px;
     }
 
     nav a {
-        font-size: 10px;
+        font-size: 9px;
     }
 
     .hero {
-        min-height: 480px;
-        padding: 90px 7%;
+        min-height: 470px;
+        padding: 85px 7%;
+    }
+
+    .gallery {
+        padding: 70px 5%;
     }
 
     .grid {
-        grid-template-columns: 1fr;
-    }
-
-    .work img {
-        height: auto;
-        max-height: 600px;
+        gap: 25px 12px;
     }
 
     .section-heading h2 {
         font-size: 38px;
     }
+
+    .section-heading span {
+        font-size: 8px;
+    }
+
+    .work p {
+        font-size: 9px;
+    }
+
+    .contact h2 {
+        font-size: 43px;
+    }
 }
-</style>
-</head>
+</style></head><body><header>
+    <div class="logo">KIANAZ VELORA</div><nav>
+    <a href="#home">HOME</a>
+    <a href="#explore">EXPLORE</a>
+    <a href="#contact">CONTACT</a>
+</nav>
 
-<body>
+</header><section class="hero" id="home"><small>FASHION MODEL • ARTIST • CREATOR</small>
 
-<header>
-    <div class="logo">KIANAZ VELORA</div>
+<h1>Kianaz<br>Velora.</h1>
 
-    <nav>
-        <a href="#home">HOME</a>
-        <a href="#explore">EXPLORE</a>
-        <a href="#contact">CONTACT</a>
-    </nav>
-</header>
+<p>
+    A PERSONAL POINT OF VIEW,
+    EXPRESSED THROUGH FASHION,
+    ART AND CREATION.
+</p>
 
-<section class="hero" id="home">
-    <small>FASHION MODEL • ARTIST • CREATOR</small>
+<a href="#explore">EXPLORE</a>
 
-    <h1>Kianaz<br>Velora.</h1>
+</section><section class="gallery" id="explore"><div class="section-heading">
+    <h2>Explore</h2>
+    <span>SELECTED WORKS — 2026</span>
+</div>
 
-    <p>A PERSONAL POINT OF VIEW, EXPRESSED THROUGH FASHION, ART AND CREATION.</p>
+<div class="grid">
 
-    <a href="#explore">EXPLORE WORKS</a>
-</section>
-
-<section class="gallery" id="explore">
-
-    <div class="section-heading">
-        <h2>Explore</h2>
-        <span>SELECTED WORKS — 2026</span>
+    <div class="work">
+        <img src="image1.jpg" alt="Fashion editorial 01">
+        <p>01 — EDITORIAL</p>
     </div>
 
-    <div class="grid">
-
-        <div class="work">
-            <img src="image1.jpg" alt="Fashion editorial 1">
-            <p>01 — EDITORIAL</p>
-        </div>
-
-        <div class="work">
-            <img src="image2.jpg" alt="Fashion editorial 2">
-            <p>02 — PORTRAIT</p>
-        </div>
-
-        <div class="work">
-            <img src="image3.jpg" alt="Fashion editorial 3">
-            <p>03 — PORTRAIT</p>
-        </div>
-
-        <div class="work">
-            <img src="image4.jpg" alt="Fashion editorial 4">
-            <p>04 — STREET STYLE</p>
-        </div>
-
+    <div class="work">
+        <img src="image2.jpg" alt="Fashion editorial 02">
+        <p>02 — PORTRAIT</p>
     </div>
-</section>
 
-<section class="contact" id="contact">
-    <h2>Get in Touch</h2>
+    <div class="work">
+        <img src="image3.jpg" alt="Fashion editorial 03">
+        <p>03 — PORTRAIT</p>
+    </div>
 
-    <p>For collaborations, projects and professional inquiries.</p>
+    <div class="work">
+        <img src="image4.jpg" alt="Fashion editorial 04">
+        <p>04 — FASHION</p>
+    </div>
 
-    <a href="mailto:hdhsjs4652@gmail.com">
-        hdhsjs4652@gmail.com
-    </a>
+    <div class="work">
+        <img src="image5.jpg" alt="Fashion editorial 05">
+        <p>05 — EDITORIAL</p>
+    </div>
 
-    <a href="https://www.instagram.com/kianazladyka/" target="_blank">
-        Instagram — @kianazladyka
-    </a>
-</section>
+    <div class="work">
+        <img src="image6.jpg" alt="Fashion editorial 06">
+        <p>06 — PERSONAL STYLE</p>
+    </div>
 
-<footer>
+    <div class="work">
+        <img src="IMG_20261212_161543_525.jpg" alt="Kianaz Velora - Photo 07">
+        <p>07 — PORTRAIT</p>
+    </div>
+
+    <div class="work">
+        <img src="InShot_20261212_162853305.jpg" alt="Kianaz Velora - Photo 08">
+        <p>08 — EDITORIAL</p>
+    </div>
+
+</div>
+
+</section><section class="contact" id="contact"><h2>Get in Touch</h2>
+
+<p>For collaborations, projects and professional inquiries.</p>
+
+<a href="mailto:hdhsjs4652@gmail.com">
+    hdhsjs4652@gmail.com
+</a>
+
+<a href="https://www.instagram.com/kianazladyka/" target="_blank">
+    Instagram — @kianazladyka
+</a>
+
+</section><footer>
     © 2026 KIANAZ VELORA — ALL RIGHTS RESERVED
-</footer>
-
-</body>
-  </html>
+</footer></body>
+    </html>
