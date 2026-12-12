@@ -3,11 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>KIANAZ VELORA | Model & Artist</title>
 
-<style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:wght@400;500;600&display=swap');
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 
+<style>
 * {
   margin: 0;
   padding: 0;
@@ -41,9 +44,9 @@ header {
 nav a {
   color: #333;
   text-decoration: none;
-  margin-left: 20px;
+  margin-left: 22px;
   font-size: 11px;
-  letter-spacing: 1px;
+  letter-spacing: 1.5px;
 }
 
 .hero {
@@ -63,7 +66,7 @@ nav a {
 
 h1 {
   font-family: 'Playfair Display', serif;
-  font-size: clamp(48px, 10vw, 105px);
+  font-size: clamp(55px, 10vw, 110px);
   font-weight: 400;
   line-height: 1.05;
 }
@@ -73,18 +76,25 @@ h1 {
   color: #77716a;
   font-size: 12px;
   letter-spacing: 2px;
+  line-height: 2;
 }
 
 .button {
   display: inline-block;
   margin-top: 35px;
-  padding: 14px 28px;
+  padding: 14px 30px;
   border: 1px solid #292825;
   width: fit-content;
   color: #292825;
   text-decoration: none;
   font-size: 10px;
-  letter-spacing: 2px;
+  letter-spacing: 3px;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #292825;
+  color: white;
 }
 
 section {
@@ -93,7 +103,7 @@ section {
 
 .section-title {
   font-family: 'Playfair Display', serif;
-  font-size: 38px;
+  font-size: 42px;
   font-weight: 400;
   margin-bottom: 35px;
 }
@@ -105,37 +115,41 @@ section {
 }
 
 .photo {
-  height: 340px;
+  width: 100%;
+  height: 440px;
+  overflow: hidden;
   background: #ded8ce;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s;
+}
+
+.photo:hover img {
+  transform: scale(1.035);
+}
+
+.placeholder {
   display: flex;
   justify-content: center;
   align-items: center;
   color: #77716a;
   font-size: 11px;
-  letter-spacing: 2px;
+  letter-spacing: 3px;
 }
 
-.photo:nth-child(2) {
-  background: #d3ccc2;
-}
-
-.photo:nth-child(3) {
-  background: #c9c1b6;
-}
-
-.photo:nth-child(4) {
-  background: #e5dfd6;
-}
-
-.about {
+.contact {
   background: #eae5dd;
 }
 
-.about p {
-  max-width: 550px;
+.contact p {
   color: #69635c;
-  line-height: 2.2;
   font-size: 14px;
+  line-height: 2;
 }
 
 .contact a {
@@ -147,7 +161,7 @@ section {
 }
 
 footer {
-  padding: 25px;
+  padding: 28px;
   text-align: center;
   border-top: 1px solid #dedbd5;
   color: #89837b;
@@ -160,13 +174,19 @@ footer {
     padding: 20px 5%;
   }
 
+  .logo {
+    font-size: 16px;
+    letter-spacing: 2px;
+  }
+
   nav a {
-    margin-left: 9px;
+    margin-left: 10px;
     font-size: 9px;
   }
 
   .hero {
     min-height: 480px;
+    padding: 80px 7%;
   }
 
   .gallery {
@@ -174,7 +194,15 @@ footer {
   }
 
   .photo {
-    height: 390px;
+    height: 430px;
+  }
+
+  section {
+    padding: 60px 7%;
+  }
+
+  .section-title {
+    font-size: 36px;
   }
 }
 </style>
@@ -184,9 +212,9 @@ footer {
 
 <header>
   <div class="logo">KIANAZ VELORA</div>
+
   <nav>
     <a href="#works">WORKS</a>
-    <a href="#about">ABOUT</a>
     <a href="#contact">CONTACT</a>
   </nav>
 </header>
@@ -195,34 +223,49 @@ footer {
 
 <div class="hero">
   <div class="small">FASHION MODEL • ARTIST • CREATOR</div>
+
   <h1>Kianaz<br>Velora.</h1>
-  <p>A personal point of view, expressed through fashion, art and creation.</p>
-  <a class="button" href="#works">EXPLORE MY WORLD</a>
+
+  <p>
+    A personal point of view, expressed through fashion, art and creation.
+  </p>
+
+  <a class="button" href="#works">EXPLORE</a>
 </div>
 
 <section id="works">
   <h2 class="section-title">Selected Works</h2>
-  <div class="gallery">
-    <div class="photo">PHOTO 01</div>
-    <div class="photo">PHOTO 02</div>
-    <div class="photo">PHOTO 03</div>
-    <div class="photo">PHOTO 04</div>
-  </div>
-</section>
 
-<section class="about" id="about">
-  <h2 class="section-title">About</h2>
-  <p>
-    Kianaz Velora is an independent creative identity
-    exploring fashion, visual art and personal expression.
-    A space for style, creativity and new perspectives.
-  </p>
+  <div class="gallery">
+
+    <div class="photo placeholder">
+      PHOTO 01
+    </div>
+
+    <div class="photo placeholder">
+      PHOTO 02
+    </div>
+
+    <div class="photo">
+      <img src="IMG_20261212_161543_525.jpg" alt="Kianaz Velora - Photo 03">
+    </div>
+
+    <div class="photo">
+      <img src="InShot_20261212_162853305.jpg" alt="Kianaz Velora - Photo 04">
+    </div>
+
+  </div>
 </section>
 
 <section class="contact" id="contact">
   <h2 class="section-title">Get in Touch</h2>
+
   <p>For collaborations and inquiries:</p>
-  <a href="mailto:hdhsjs4652@gmail.com">hdhsjs4652@gmail.com</a>
+
+  <a href="mailto:hdhsjs4652@gmail.com">
+    hdhsjs4652@gmail.com
+  </a>
+
   <a href="https://www.instagram.com/kianazladyka/" target="_blank">
     Instagram — @kianazladyka
   </a>
@@ -235,4 +278,4 @@ footer {
 </footer>
 
 </body>
-</html>
+  </html>
